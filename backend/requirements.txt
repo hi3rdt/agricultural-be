@@ -1,0 +1,9 @@
+fastapi
+openpyxl
+uvicorn[standard]
+google-generativeai
+ultralytics
+opencv-python-headless
+httpx
+pydantic
+gmqtt
